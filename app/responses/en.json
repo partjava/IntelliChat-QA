@@ -1,0 +1,16 @@
+{
+  "fallback": [
+    "I am still learning about that topic. Could you rephrase it?",
+    "I could not find an exact answer, but I can keep searching with you."
+  ],
+  "greeting": [
+    "Hi there! I'm your bilingual AI assistant. How can I help?",
+    "Nice to meet you! I can reply in both English and Chinese."
+  ],
+  "sentiment_hint": {
+    "positive": "Love the energy! 🎉",
+    "neutral": "Got it, let's keep exploring.",
+    "negative": "I hear you. Let's solve it together."
+  }
+}
+

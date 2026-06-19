@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>IntelliChat 智能问答系统</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', Arial, sans-serif;
+            background: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            max-width: 800px;
+            width: 90%;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h1 {
+            color: #1a73e8;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #5f6368;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+
+        ul {
+            line-height: 2;
+            color: #333;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            color: #1a73e8;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #888;
+        }
+
+        code {
+            background: #e8f0fe;
+            color: #1a73e8;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: Consolas, monospace;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>IntelliChat 智能问答系统</h1>
+        <div class="subtitle">基于 RAG 架构与多语言 Transformer 的下一代对话引擎</div>
+
+        <h3>🚀 核心功能</h3>
+        <ul>
+            <li><span class="highlight">混合检索 (Hybrid Retrieval)</span>：融合语义向量与关键词匹配，精准命中知识点。</li>
+            <li><span class="highlight">智能重排序 (Re-ranking)</span>：引入 Cross-Encoder 二次精排，显著提升回答准确率。</li>
+            <li><span class="highlight">多语言情感分析</span>：实时感知用户情绪，提供更有温度的对话体验。</li>
+            <li><span class="highlight">可视化 NLP 流水线</span>：透明展示分词、NER、检索候选等内部处理逻辑。</li>
+        </ul>
+
+        <div class="footer">
+            <p>启动方式：在 <code>qa</code> 目录下运行 <code>streamlit run ui_app.py</code></p>
+            <p><a href="../index.html" style="color: #1a73e8; text-decoration: none;">← 返回首页</a></p>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,9 @@
+[client]
+showErrorDetails = false
+
+[server]
+headless = true
+
+[logger]
+level = "error"
+
